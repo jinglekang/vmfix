@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.pyz
+*.deb
+*.tar.xz
+*.dsc
+/dist/
